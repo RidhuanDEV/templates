@@ -3,5 +3,7 @@
     "source.fixAll.eslint": "explicit"
   },
   "eslint.workingDirectories": ["./backend", "./frontend"],
-  "eslint.run": "onSave"
+  "eslint.run": "onSave",
+  "files.eol": "\n",
+  "editor.formatOnSave": true
 }

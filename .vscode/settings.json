@@ -1,0 +1,9 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "eslint.workingDirectories": [{ "pattern": "./*/" }],
+  "eslint.run": "onSave",
+  "files.eol": "\n",
+  "editor.formatOnSave": true
+}
