@@ -1,5 +1,9 @@
 # 🚀 My Project Templates
 
+![Lint Status](https://github.com/RidhuanDEV/templates/actions/workflows/lint.yml/badge.svg)
+![License](https://img.shields.io/github/license/RidhuanDEV/templates)
+![Node Version](https://img.shields.io/badge/node-%3E%3D20-blue)
+
 Repository ini berisi kumpulan template siap pakai untuk mempercepat proses development aplikasi web dan manajemen sistem. Dibuat untuk mempermudah setup awal proyek dengan standar yang sudah terkonfigurasi.
 
 ## 📋 Tentang Repository Ini
@@ -22,6 +26,19 @@ Repository ini menyediakan berbagai template yang sudah dikonfigurasi dengan sta
 
 ---
 
+## 📂 Struktur Repository
+
+```text
+.
+├── .github/          # GitHub Actions (Linting on Push)
+├── .husky/           # Git Hooks (Linting on Commit)
+├── [nama-template]/  # Folder mandiri tiap project
+├── eslint.config.mjs # Konfigurasi Master ESLint
+├── .editorconfig     # Global formatting rules
+└── package.json      # DevDependencies & Automation Scripts
+```
+---
+
 ## 🚀 Cara Penggunaan
 
 ## Mengambil Satu Folder Saja (Direkomendasikan)
@@ -39,6 +56,7 @@ git clone https://github.com/RidhuanDEV/templates.git
 ## 🛠️ Langkah Setup
 
 - **Masuk ke folder**: cd [nama-folder-template]
+- **Prerequisites**: Pastikan menggunakan Node.js v20+
 - **Install Dependencies**: npm install
 - **Konfigurasi Env**: Salin .env.example menjadi .env
 - **Jalankan Project**: npm run dev
@@ -48,6 +66,7 @@ git clone https://github.com/RidhuanDEV/templates.git
 ## 🤝 Kontribusi
 
 Kontribusi selalu terbuka! Silakan Fork repository ini, buat branch baru, dan ajukan Pull Request.
+Pastikan kode kamu lolos pengecekan ```npm run lint``` sebelum mengajukan PR.
 
 ## 📄 License
 
